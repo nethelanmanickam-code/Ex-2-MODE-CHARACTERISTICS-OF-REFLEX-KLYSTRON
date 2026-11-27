@@ -71,4 +71,17 @@ If the main supply failed in the middle of the experiment, come to 1st condition
 
 Don’t increase the repeller voltage more than -70V (i.e.) it should be between -70V to 270V.
 
+## TABULATION:
+<img width="1280" height="895" alt="image" src="https://github.com/user-attachments/assets/653f135e-1798-4557-8fdd-969416c6e83d" />
+
+## GRAPH:
+<img width="929" height="1280" alt="image" src="https://github.com/user-attachments/assets/7ac3a92b-4a76-46d2-a810-0483679b9e5d" />
+
+
+
+
 ## RESULT:
+Thus, the experiment confirms the reflex klystron’s suitability as a reliable, variable-frequency microwave source for laboratory applications.
+
+
+
