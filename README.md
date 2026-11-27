@@ -1,4 +1,7 @@
 # Ex-2-MODE-CHARACTERISTICS-OF-REFLEX-KLYSTRON
+NAME: NETHELAN M
+
+REG.NO.: 212225060182
 ## AIM:
 
 To study mode characteristics of reflex klystron and hence to determine mode number,transit time electronic tuning range (ETR) and electronic tuning sensitivity (ETS)
